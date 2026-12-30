@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulário de Feedback</title>
+</head>
+<body>
+
+  <!-- Adicione o onsubmit direto na tag form -->
+  <form class="form-feedback" onsubmit="enviarFeedback(event)">
+    <div>
+      <label for="nome">Nome:</label><br />
+      <input type="text" id="nome" name="nome" required />
+    </div>
+
+    <div>
+      <label for="email">E-mail:</label><br />
+      <input type="email" id="email" name="email" required />
+    </div>
+
+    <div>
+      <label for="coment">Comentário:</label><br />
+      <textarea id="coment" name="coment" required></textarea>
+    </div>
+
+    <button type="submit" id="btn-enviar">Enviar</button>
+    <p id="mensagem-status"></p>
+  </form>
+
+  <script>
+    async function enviarFeedback(event) {
+      // 1. Impede que a página recarregue ao clicar em Enviar
+      ebvent.preventDefault();
+
+      // 2. Cole aqui o link gerado pelo serviço gratuito (ex: Formspree)
+      const URL_DESTINO = "https://formspree.io/f/mrpkjooz";
+
+      const form = event.target;
+      const botao = document.getElementById("btn-enviar");
+      const status = document.getElementById("mensagem-status");
+
+      // 3. Captura exatamente os valores dos seus inputs
+      const dados = {
+        nome: document.getElementById("nome").value.trim(),
+        email: document.getElementById("email").value.trim(),
+        coment: document.getElementById("coment").value.trim()
+      };
+
+      botao.disabled = true;
+      status.textContent = "Enviando...";
+
+      try {
+        // 4. Envia os dados para fora (para o serviço externo)
+        const resposta = await fetch(URL_DESTINO, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Accept": "application/json"
+          },
+          body: JSON.stringify(dados)
+        });
+
+        if (resposta.ok) {
+          status.textContent = "Feedback enviado com sucesso! Obrigado.";
+          form.reset(); // Limpa os campos após enviar
+        } else {
+          status.textContent = "Erro ao enviar. Tente novamente.";
+        }
+      } catch (erro) {
+        status.textContent = "Falha de conexão. Verifique sua internet.";
+      } finally {
+        botao.disabled = false;
+      }
+    }
+  </script>
+
+</body>
+</html>

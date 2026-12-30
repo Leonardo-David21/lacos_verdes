@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Laços Verdes </title>
+    <meta name="distinctio" content="Programa ambiental para arborização nas cidades">
+    <link rel="stylesheet" href="index.css">
+    </head>
+
+    <body>
+
+    <header>
+     <div class="tamanho" >
+       <nav>
+         <ul id="inicio">
+            <li>
+               <a href="projeto.html"> Projeto </a> 
+            </li>
+            <li>
+               <a href="index.html">Faça Parte</a> 
+            </li>
+            <li>
+               <a href="cotato.html">Contato</a> 
+            </li>
+         </ul>
+        </nav>
+            <h1 > Laços Verdes  </h1>
+              <img id="laços" src="img/depositphotos_254155588-stock-illustration-infinity-flourish-symbol-icon-green.jpg" alt="">
+            <h2>Início do projeto</h2>
+            <p>  &bull; Projeto Laços Verdes: Semeando o Futuro em Nova Odessa
+​                        O Projeto Laços Verdes nasce com o propósito de transformar a paisagem de Nova Odessa e região, unindo a comunidade escolar e os cidadãos em torno da arborização urbana. Mais do que plantar mudas, buscamos criar laços de responsabilidade e cuidado com o nosso ecossistema local entre outros benefícios.</p>
+        </header>
+        <main>
+            
+            <Section>
+               <h2> Ações para ajuadar o meio ambiente </h2> 
+               <table border="5">
+                    <thead>
+                       <tr> 
+                       <th> Por que Arborizar ? </th>
+                       </tr>
+                   </thead>
+                   <tbody>
+                
+                      <tr> 
+                      <td>  &bull; Acreditamos que a educação é a semente de um ambiente mais equilibrado. <br> Nosso foco é levar o conhecimento técnico e a paixão pela natureza para dentro e fora das escolas, destacando que cada árvore plantada contribui para:<br>
+                            ​Melhoria do clima e purificação do ar na nossa região e preservação da biodiversidade local.</td>
+                      </tr>
+                   </tbody>
+                  
+                </table>
+                <img src="img/prediosusten.jpg" alt="">
+      
+
+             </section>
+             <section>
+                <table border="5">
+                    <thead>
+                       <tr> 
+                       <th> ​Nossa Missão  </th>
+                       </tr>
+                   </thead>
+                   <tbody>
+                
+                      <tr> 
+                      <td>   ​Nossa Missão: <br> Despertar em cada jovem o papel de guardião da natureza, transformando Nova Odessa em um exemplo de sustentabilidade e harmonia entre o urbano e o verde. <br> Conscientização ambiental prática e direta para os estudantes.
+                                   <br>Por que Nova Odessa? <br>
+                                   ​Nossa cidade tem um potencial verde incrível! Queremos que as futuras gerações possam caminhar por ruas mais frescas e ver a fauna local retornando ao nosso convívio. O projeto busca fortalecer a identidade da nossa terra como um lugar que cuida do que é seu.</td>
+                
+                      </tr>
+                   </tbody>
+                </table>
+            </section>
+           
+            <section>
+                <h2> Lista de benefícios  </h2>
+              
+                <summary> Olhando mais próximo </summary>
+                <ol>
+                    <li>
+                    Conforto Térmico e Ambiental <br>
+                     ​Redução de Ilhas de Calor: A sombra das árvores e a evapotranspiração podem reduzir a temperatura local em até 5°C.
+                    </li>
+                    <li>
+                    ​Purificação do Ar: Folhas filtram poluentes (CO2, poeira e fuligem), devolvendo oxigênio puro para a comunidade.</li>
+                    </li>
+                    <li>​Barreira Acústica: A vegetação densa atua como um isolante natural contra o ruído do trânsito.</li>
+                    <li>Saúde Mental e Psicológica
+                        ​Redução do Estresse: O contato visual com o verde diminui os níveis de cortisol, promovendo relaxamento imediato.
+                        ​Combate à ansiedade, espaços arborizados incentivam a contemplação e o "mindfulness" natural, auxiliando no tratamento de depressão e fadiga mental.
+                        </li>
+                </ol>    
+                 
+            </section>
+             <section>
+               <table border="5">
+                    <thead>
+                       <tr> 
+                       <th> Compromisso social </th>
+                       </tr>
+                   </thead>
+                   <tbody>
+                
+                      <tr> 
+                      <td> &bull; Com a conclusão do Projeto Laços Verdes, reafirmamos nosso compromisso com a regeneração ambiental e o fortalecimento das redes comunitárias. Agradecemos a cada voluntário e parceiro que transformou sementes em futuro, consolidando um legado de sustentabilidade e respeito à biodiversidade local.</td>
+                
+                      </tr>
+                   </tbody>
+                </table>
+             </section>
+        <section>
+            <h2>   Tabela </h2>
+      <form class="form-feedback" onsubmit="enviarFeedback(event)">
+    <div>
+      <label for="nome">Nome:</label><br />
+      <input type="text" id="nome" name="nome" required />
+    </div>
+
+    <div>
+      <label for="email">E-mail:</label><br />
+      <input type="email" id="email" name="email" required />
+    </div>
+
+    <div>
+      <label for="coment">Comentário:</label><br />
+      <textarea id="coment" name="coment" required></textarea>
+    </div>
+
+    <button type="submit" id="btn-enviar">Enviar</button>
+    <p id="mensagem-status"></p>
+  </form>
+
+  <script>
+    async function enviarFeedback(event) {
+      // 1. Impede que a página recarregue ao clicar em Enviar
+      ebvent.preventDefault();
+
+      // 2. Cole aqui o link gerado pelo serviço gratuito (ex: Formspree)
+      const URL_DESTINO = "https://formspree.io/f/mrpkjooz";
+
+      const form = event.target;
+      const botao = document.getElementById("btn-enviar");
+      const status = document.getElementById("mensagem-status");
+
+      // 3. Captura exatamente os valores dos seus inputs
+      const dados = {
+        nome: document.getElementById("nome").value.trim(),
+        email: document.getElementById("email").value.trim(),
+        coment: document.getElementById("coment").value.trim()
+      };
+
+      botao.disabled = true;
+      status.textContent = "Enviando...";
+
+      try {
+        // 4. Envia os dados para fora (para o serviço externo)
+        const resposta = await fetch(URL_DESTINO, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Accept": "application/json"
+          },
+          body: JSON.stringify(dados)
+        });
+
+        if (resposta.ok) {
+          status.textContent = "Feedback enviado com sucesso! Obrigado.";
+          form.reset(); // Limpa os campos após enviar
+        } else {
+          status.textContent = "Erro ao enviar. Tente novamente.";
+        }
+      } catch (erro) {
+        status.textContent = "Falha de conexão. Verifique sua internet.";
+      } finally {
+        botao.disabled = false;
+      }
+    }
+  </script>
+
+            </form>
+        </section>
+    </main>
+    <footer> 
+        <p> &bull;Junte-se a nós! Vamos cultivar essa ideia e garantir um futuro mais fresco e cheio de vida para todos..</p>
+        <p> <a href="" target="_blank"></a> </p>
+    </footer>
+
+   
+
+     </body>
+</html> 
