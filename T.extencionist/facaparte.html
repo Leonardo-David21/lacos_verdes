@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faça Parte — Laços Verdes</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="topbar" aria-label="Navegação principal">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="img/depositphotos_254155588-stock-illustration-infinity-flourish-symbol-icon-green.jpg" alt="Símbolo Laços Verdes">
+        <span>Laços Verdes</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="projeto.html">O Projeto</a></li>
+        <li><a href="faca-parte.html" aria-current="page">Faça Parte</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero hero--compact">
+      <div>
+        <span class="hero-badge">Voluntariado</span>
+        <h1>Plante o futuro conosco</h1>
+        <p>Sua participação ajuda a levar sombra, biodiversidade e cuidado contínuo aos bairros.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h2>Formas de participar</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <h3>Voluntário de campo</h3>
+          <p>Participe dos mutirões de plantio nos fins de semana e apoie o cuidado inicial das mudas.</p>
+        </article>
+        <article class="card">
+          <h3>Adote uma árvore</h3>
+          <p>Comprometa-se a regar e acompanhar uma muda na calçada ou praça próxima da sua casa.</p>
+        </article>
+        <article class="card">
+          <h3>Apoio e doações</h3>
+          <p>Contribua com mudas nativas, substrato, ferramentas ou divulgação na comunidade.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Inscreva-se agora</h2>
+      <form class="form-card" action="#" method="POST">
+        <div class="form-group">
+          <label for="nome">Nome completo</label>
+          <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="whatsapp">WhatsApp (com DDD)</label>
+          <input type="tel" id="whatsapp" name="whatsapp" placeholder="(19) 99999-9999" required>
+        </div>
+
+        <div class="form-group">
+          <label for="participacao">Como você gostaria de ajudar?</label>
+          <select id="participacao" name="participacao">
+            <option value="mutirao">Participar dos mutirões de plantio</option>
+            <option value="adotar">Adotar e cuidar de uma muda</option>
+            <option value="doacao">Doar mudas ou materiais</option>
+            <option value="divulgacao">Ajudar na organização e divulgação</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="mensagem">Dúvida ou sugestão de local (opcional)</label>
+          <textarea id="mensagem" name="mensagem" placeholder="Ex.: Praça ou rua que precisa de arborização..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary">Quero fazer parte</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Projeto Laços Verdes. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>

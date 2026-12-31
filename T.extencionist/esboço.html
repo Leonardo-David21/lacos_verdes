@@ -1,60 +1,406 @@
-<div class="tamanho" >
-     <nav>
-        <ul>
+/*@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&display=swap');
+* {
+  margin: 0;
+  padding: 0;}
+
+body {
+  color:rgb(166, 178, 168);
+  font-family:"Cabin", sans-serif; 
+  background-size: cover;
+  background-image:url('img/vecteezy_nature-leaves-green-background-in-garden-at-spring-dark_2928533.jpg') ;
+  max-width: 100%;
+  overflow-x: hidden;
+  padding: 10px;
+}
+
+header{
+  padding: 2rem;
+  text-align: center;
+  margin-bottom: 40px;
+
+
+ }
+ #inicio{
+  display: flex;
+  justify-content: space-between;
+  background-color: transparent;
+  color: rgb(237, 237, 237);
+
+
+ }
+
+ #laços{
+  width: 20rem;
+  border: 7px solid rgb(22, 197, 25)  ;
+  border-radius: 50rem;
+  margin: 10px;
+ }
+ main {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem
+  ;
+ }
+
+ section{
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+ }
+
+
+ol {
+ 
+  color: aliceblue;
+    
+}
+li{
+  font-size: 2rem ;
+}
+
+a { 
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 3rem;
+   
+}
+
+img {
+  background-attachment: fixed;
+}    
+
+.tamanho{
+  padding: 10px 80px ;
+  
+}
+
+nave a:hover {
+color: rgb(20, 50, 20); 
+  
+
+}
+ h1{
+  color: rgb(237, 237, 237);
+  font-size: 5rem;
+  background-color: transparent;
+  margin: 2rem;
+  
+}
+ 
+ h2{
+  color: rgb(237, 237, 237);
+  border: 7px solid rgb(237, 237, 237);
+  background-color: transparent;
+  text-align: center;
+  font-size: 2rem;
+
+ }
+
+ th{ background-color:rgb(66, 50, 16);
+
+     padding: 1rem;
+     font-size: 25px;
+ 
+  
+     
+}
+ tr{
+  background-color: rgb(9, 53, 10);
+  color: rgb(237, 237, 237);
+;
+ }
+
+ td{
+  font-size: 1.5rem;
+
+ }
+
+  p {
+    background-color: rgb(9, 53, 10);
+    font-size: 1.5rem;
+    color: aliceblue;
+   
+  }
+
+  table{
+    width: 100%; 
+    margin-bottom: 30px;
+    background-color: green;
+
+  }
+
+  fieldset{
+    
+    border: 2px solid rgb(244, 249, 244);
+    border-radius: 5px;
+    padding: 1rem;
+    
+    
+  }
+  form{
+    border: 3px solid rgb(209, 239, 209) ; }
+    
+  
+  input{
+    border: 2px solid rgb(14, 14, 14);
+    width: 80rem; 
+    border-radius: 5px;
+    padding: 1rem;
+
+    
+    
+  }
+  
+  textarea{
+    border: 2px solid rgb(14, 14, 14);
+    width: 80rem;
+    border-radius: 5px;
+    padding: 1rem;
+  }
+
+  img{ 
+    width: 40rem ;
+
+  }
+  b {
+    font-size: 20px ;
+    color: black;
+    
+  }
+ 
+ 
+  @media (max-width: 768px) {
+  .grupo-comp,
+  .contato-lacos-verdes,
+  .form-feedback,
+  .tabela {
+    width: 100% !important;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  /* Faz os campos internos caberem dentro da classe .form-feedback */
+  .form-feedback input,
+  .form-feedback textarea,
+  .form-feedback select,
+  .form-feedback button,
+  .form-feedback table {
+    width: 100% !important;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+.btn-whatsapp {
+  display:inline-block;
+  margin-top: 12px;
+  padding: 12px 20px;
+  width: 30rem;
+  border-radius: 50rem;
+  background-color:green;
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  border:7px solid rgb(22, 197, 25) ;
+}
+
+.btn-whatsapp:hover {
+  background-color: #0b4107;}
+
+
+
+ <!--<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Laços Verdes </title>
+    <meta name="distinctio" content="Programa ambiental para arborização nas cidades">
+    <link rel="stylesheet" href="index.css">
+    </head>
+
+    <body>
+
+    <header>
+     <div class="tamanho" >
+       <nav>
+         <ul id="inicio">
             <li>
                <a href="projeto.html"> Projeto </a> 
             </li>
             <li>
-               <a href="index.html">Faça Parte</a> 
+               <a href= "facaparte.html">Faça Parte</a> 
             </li>
             <li>
-               <a href="cotato.html">Contato</a> 
+               <a href="contato.html">Contato</a> 
             </li>
-        </ul>
-     </nav>
-    <h1> Laços Verdes </h1>
-    <h2> Para um mundo melhor faça o melhor programa ambiental de arborização </h2>
-   <main>
-    <section>
-        <h3> Sobre o projeto </h3>
-        <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel aliquid iure quia blanditiis dolorum, doloremque distinctio laudantium vitae minima maiores sunt voluptatibus atque facilis, accusamus expedita inventore consequuntur dicta fuga? Lorem ipsum, dolor sit amet consectetur adipisicing elit. Excepturi veniam nesciunt dolor esse at aspernatur iste repellat quasi ea, illum, quisquam tempora possimus repudiandae eius. Impedit vero veritatis fugiat cumque Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis reiciendis, magni soluta, harum nulla velit ipsa voluptatibus illo deserunt vero unde debitis. Perspiciatis quis amet, dolore autem atque magnam sequi.
-        </p>
-
-
-    </section>
-    <section>
-        <h3> Benefícios da arborização </h3>
-        <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel aliquid iure quia blanditiis dolorum, doloremque distinctio laudantium vitae minima maiores sunt voluptatibus atque facilis, accusamus expedita inventore consequuntur dicta fuga? Lorem ipsum, dolor sit amet consectetur adipisicing elit. Excepturi veniam nesciunt dolor esse at aspernatur iste repellat quasi ea, illum, quisquam tempora possimus repudiandae eius. Impedit vero veritatis fugiat cumque Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis reiciendis, magni soluta, harum nulla velit ipsa voluptatibus illo deserunt vero unde debitis. Perspiciatis quis amet, dolore autem atque magnam sequi.
-        </p>
-        
-
-    </section>
-    <section>
-        <h3> Ubarização em prática  </h3>
-        <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel aliquid iure quia blanditiis dolorum, doloremque distinctio laudantium vitae minima maiores sunt voluptatibus atque facilis, accusamus expedita inventore consequuntur dicta fuga? Lorem ipsum, dolor sit amet consectetur adipisicing elit. Excepturi veniam nesciunt dolor esse at aspernatur iste repellat quasi ea, illum, quisquam tempora possimus repudiandae eius. Impedit vero veritatis fugiat cumque Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis reiciendis, magni soluta, harum nulla velit ipsa voluptatibus illo deserunt vero unde debitis. Perspiciatis quis amet, dolore autem atque magnam sequi.
-        </p>   
-        
-
-    </section>
-
-   </main>
-</div>
-
-    <section>
-            <table border="5">
-                <thead>
-
-                </thead>
-                <tbody>
+         </ul>
+        </nav>
+            <h1 > Laços Verdes  </h1>
+              <img id="laços" src="img/depositphotos_254155588-stock-illustration-infinity-flourish-symbol-icon-green.jpg" alt="">
+            <h2>Início do projeto</h2>
+            <p>  &bull; Projeto Laços Verdes: Semeando o Futuro em Nova Odessa
+​                        O Projeto Laços Verdes nasce com o propósito de transformar a paisagem de Nova Odessa e região, unindo a comunidade escolar e os cidadãos em torno da arborização urbana. Mais do que plantar mudas, buscamos criar laços de responsabilidade e cuidado com o nosso ecossistema local entre outros benefícios.</p>
+        </header>
+        <main>
+            
+            <Section>
+               <h2> Ações para ajuadar o meio ambiente </h2> 
+               <table border="5">
+                    <thead>
+                       <tr> 
+                       <th> Por que Arborizar ? </th>
+                       </tr>
+                   </thead>
+                   <tbody>
                 
-                  <tr> 
-                      <td>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Veritatis sequi amet inventore. Consequuntur nostrum iure beatae optio sint soluta doloremque perferendis magnam, quia fuga itaque non unde labore. Placeat labore, est, aliquam nam alias quidem unde consequatur delectus itaque id sapiente autem, ab laboriosam corrupti! Libero in animi placeat repudiandae non, ipsa provident excepturi molestiae aperiam aut quidem numquam enim aliquam aspernatur. Necessitatibus deleniti, enim ducimus provident rerum in fugiat delectus nam perferendis placeat dicta repellendus architecto, incidunt sunt alias. Animi, explicabo dignissimos quidem minus temporibus dolorum soluta praesentium nisi. Dolore vero fuga accusantium necessitatibus qui repudiandae veritatis sit in.</td>
-                
-                  </tr>
-                </tbody>
-            </table>
+                      <tr> 
+                      <td>  &bull; Acreditamos que a educação é a semente de um ambiente mais equilibrado. <br> Nosso foco é levar o conhecimento técnico e a paixão pela natureza para dentro e fora das escolas, destacando que cada árvore plantada contribui para:<br>
+                            ​Melhoria do clima e purificação do ar na nossa região e preservação da biodiversidade local.</td>
+                      </tr>
+                   </tbody>
+                  
+                </table>
+                <img src="img/prediosusten.jpg" alt="">
+      
 
-     </section>
+             </section>
+             <section>
+                <table border="5">
+                    <thead>
+                       <tr> 
+                       <th> ​Nossa Missão  </th>
+                       </tr>
+                   </thead>
+                   <tbody>
+                
+                      <tr> 
+                      <td>   ​Nossa Missão: <br> Despertar em cada jovem o papel de guardião da natureza, transformando Nova Odessa em um exemplo de sustentabilidade e harmonia entre o urbano e o verde. <br> Conscientização ambiental prática e direta para os estudantes.
+                                   <br>Por que Nova Odessa? <br>
+                                   ​Nossa cidade tem um potencial verde incrível! Queremos que as futuras gerações possam caminhar por ruas mais frescas e ver a fauna local retornando ao nosso convívio. O projeto busca fortalecer a identidade da nossa terra como um lugar que cuida do que é seu.</td>
+                
+                      </tr>
+                   </tbody>
+                </table>
+            </section>
+           
+            <section>
+                <h2> Lista de benefícios  </h2>
+              
+                <summary> Olhando mais próximo </summary>
+                <ol>
+                    <li>
+                    Conforto Térmico e Ambiental <br>
+                     ​Redução de Ilhas de Calor: A sombra das árvores e a evapotranspiração podem reduzir a temperatura local em até 5°C.
+                    </li>
+                    <li>
+                    ​Purificação do Ar: Folhas filtram poluentes (CO2, poeira e fuligem), devolvendo oxigênio puro para a comunidade.</li>
+                    </li>
+                    <li>​Barreira Acústica: A vegetação densa atua como um isolante natural contra o ruído do trânsito.</li>
+                    <li>Saúde Mental e Psicológica
+                        ​Redução do Estresse: O contato visual com o verde diminui os níveis de cortisol, promovendo relaxamento imediato.
+                        ​Combate à ansiedade, espaços arborizados incentivam a contemplação e o "mindfulness" natural, auxiliando no tratamento de depressão e fadiga mental.
+                        </li>
+                </ol>    
+                 
+            </section>
+             <section>
+               <table border="5">
+                    <thead>
+                       <tr> 
+                       <th> Compromisso social </th>
+                       </tr>
+                   </thead>
+                   <tbody>
+                
+                      <tr> 
+                      <td> &bull; Com a conclusão do Projeto Laços Verdes, reafirmamos nosso compromisso com a regeneração ambiental e o fortalecimento das redes comunitárias. Agradecemos a cada voluntário e parceiro que transformou sementes em futuro, consolidando um legado de sustentabilidade e respeito à biodiversidade local.</td>
+                
+                      </tr>
+                   </tbody>
+                </table>
+             </section>
+        <section class="tabela">
+            <h2>   Tabela </h2>
+      <form class="form-feedback" onsubmit="enviarFeedback(event)">
+    <div>
+      <label for="nome">Nome:</label><br />
+      <input type="text" id="nome" name="nome" required />
+    </div>
+
+    <div>
+      <label for="email">E-mail:</label><br />
+      <input type="email" id="email" name="email" required />
+    </div>
+
+    <div>
+      <label for="coment">Comentário:</label><br />
+      <textarea id="coment" name="coment" required></textarea>
+    </div>
+
+    <button type="submit" id="btn-enviar">Enviar</button>
+    <p id="mensagem-status"></p>
+  </form>
+
+  <script>
+    async function enviarFeedback(event) {
+      // 1. Impede que a página recarregue ao clicar em Enviar
+      ebvent.preventDefault();
+
+      // 2. Cole aqui o link gerado pelo serviço gratuito (ex: Formspree)
+      const URL_DESTINO = "https://formspree.io/f/mrpkjooz";
+
+      const form = event.target;
+      const botao = document.getElementById("btn-enviar");
+      const status = document.getElementById("mensagem-status");
+
+      // 3. Captura exatamente os valores dos seus inputs
+      const dados = {
+        nome: document.getElementById("nome").value.trim(),
+        email: document.getElementById("email").value.trim(),
+        coment: document.getElementById("coment").value.trim()
+      };
+
+      botao.disabled = true;
+      status.textContent = "Enviando...";
+
+      try {
+        // 4. Envia os dados para fora (para o serviço externo)
+        const resposta = await fetch(URL_DESTINO, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Accept": "application/json"
+          },
+          body: JSON.stringify(dados)
+        });
+
+        if (resposta.ok) {
+          status.textContent = "Feedback enviado com sucesso! Obrigado.";
+          form.reset(); // Limpa os campos após enviar
+        } else {
+          status.textContent = "Erro ao enviar. Tente novamente.";
+        }
+      } catch (erro) {
+        status.textContent = "Falha de conexão. Verifique sua internet.";
+      } finally {
+        botao.disabled = false;
+      }
+    }
+  </script>
+
+            </form>
+        </section>
+    </main>
+    <footer> 
+        <p> &bull;Junte-se a nós! Vamos cultivar essa ideia e garantir um futuro mais fresco e cheio de vida para todos..</p>
+        <p> <a href="" target="_blank"></a> </p>
+    </footer>
+
+   
+
+     </body>
+</html> -->
